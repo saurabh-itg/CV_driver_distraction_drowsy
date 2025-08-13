@@ -1,0 +1,41 @@
+video_path,normal_EAR,dynamic_threshold,max_consecutive_drowsy_frames,video_predicted_label,Actual label
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3930172_dms_drowsy_4.mp4,0.0992,0.0695,13,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3932842_dms_drowsy_1.mp4,0.1526,0.1068,9,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3933940_dms_drowsy_4.mp4,0.1459,0.1021,3,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3935656_dms_drowsy_3.mp4,0.1801,0.1261,8,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3935656_dms_drowsy_4.mp4,0.158,0.1106,4,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3935656_dms_drowsy_5.mp4,0.1387,0.0971,6,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3955562_dms_drowsy_2.mp4,0.2432,0.1702,9,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3955795_dms_drowsy_25.mp4,0.3512,0.2458,19,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3957456_dms_drowsy_1.mp4,0.1626,0.1138,27,Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3957456_dms_drowsy_2.mp4,0.1626,0.1138,27,Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3975446_dms_drowsy_4.mp4,0.3039,0.2127,5,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3978204_dms_drowsy_1.mp4,0.2037,0.1426,13,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3978795_dms_drowsy_4.mp4,0.2392,0.1674,10,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3979710_dms_drowsy_1.mp4,0.4511,0.3158,19,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3979710_dms_drowsy_2.mp4,0.2463,0.1724,2,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3980006_dms_drowsy_1.mp4,0.2762,0.1933,9,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3981259_dms_drowsy_1.mp4,0.2866,0.2006,5,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3988328_dms_drowsy_1.mp4,0.265,0.1855,4,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3988328_dms_drowsy_2.mp4,0.3137,0.2196,15,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Distraction\3988328_dms_drowsy_6.mp4,0.1308,0.0916,7,Not Drowsy,Not Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\360326202501_dms_drowsy_12.mp4,0.2439,0.1707,13,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3933940_dms_drowsy_12.mp4,0.1842,0.129,8,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3937751_dms_drowsy_5.mp4,0.1771,0.124,3,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3953799_dms_drowsy_2.mp4,0.2492,0.1744,10,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3954648_dms_drowsy_23.mp4,0.3482,0.2437,30,Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3955708_dms_drowsy_3.mp4,0.2517,0.1762,14,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3958643_dms_drowsy_6.mp4,0.2275,0.1592,13,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3958754_dms_drowsy_9.mp4,0.1703,0.1192,10,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3962857_dms_drowsy_1.mp4,0.2023,0.1416,3,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3962857_dms_drowsy_2.mp4,0.2519,0.1763,2,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3962857_dms_drowsy_7.mp4,0.2782,0.1947,10,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3973109_dms_drowsy_1.mp4,0.2871,0.201,11,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3973109_dms_drowsy_2.mp4,0.3089,0.2163,7,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3973109_dms_drowsy_3.mp4,0.3111,0.2178,11,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3976579_dms_drowsy_2.mp4,0.1542,0.1079,10,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3980006_dms_drowsy_3.mp4,0.1573,0.1101,9,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3980006_dms_drowsy_4.mp4,0.1451,0.1016,5,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3980481_dms_drowsy_2.mp4,0.221,0.1547,14,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3985470_dms_drowsy_1.mp4,0.2099,0.1469,2,Not Drowsy,Drowsy
+C:/Users/OFA2KOR/Downloads/Test_data_phase2\Drowsy\3991093_dms_drowsy_1.mp4,0.2046,0.1432,4,Not Drowsy,Drowsy
